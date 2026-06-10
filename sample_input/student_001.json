@@ -1,0 +1,66 @@
+{
+  "student_id": "student_001",
+  "name": "Arjun Mehta",
+  "nationality": "Indian",
+  "education": [
+    {
+      "degree": "B.Tech",
+      "field": "Computer Science and Engineering",
+      "institution": "NIT Trichy",
+      "country": "India",
+      "year": 2022,
+      "gpa": "8.7/10",
+      "thesis": null
+    },
+    {
+      "degree": "M.Tech",
+      "field": "Data Science and Artificial Intelligence",
+      "institution": "IIT Hyderabad",
+      "country": "India",
+      "year": 2024,
+      "gpa": "9.1/10",
+      "thesis": "Federated Learning with Differential Privacy for Healthcare Data"
+    }
+  ],
+  "skills": [
+    "Python", "PyTorch", "TensorFlow", "Scikit-learn",
+    "Federated Learning", "Differential Privacy",
+    "Transformers", "LLMs", "RAG pipelines",
+    "SQL", "Apache Spark", "Docker", "Git"
+  ],
+  "publications": [
+    {
+      "title": "Privacy-Preserving Federated Learning for Clinical NLP",
+      "venue": "IEEE BIBM 2023",
+      "type": "conference paper"
+    }
+  ],
+  "projects": [
+    {
+      "name": "FedMed",
+      "description": "Federated learning system for multi-hospital EHR classification with DP-SGD noise injection"
+    },
+    {
+      "name": "ExplainRx",
+      "description": "SHAP and LIME based explainability wrapper for drug interaction prediction models"
+    },
+    {
+      "name": "LLM-Triage",
+      "description": "RAG pipeline for clinical triage using LLaMA and FAISS over medical knowledge base"
+    }
+  ],
+  "research_interests": [
+    "Federated Learning and Privacy-Preserving Machine Learning",
+    "Trustworthy and Explainable AI",
+    "Machine Learning for Healthcare",
+    "Large Language Models and Clinical NLP",
+    "Responsible AI and AI Governance"
+  ],
+  "target_countries": ["US", "CA", "AU"],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2025
+  },
+  "intro_call_summary": "Arjun is a strong M.Tech graduate from IIT Hyderabad with a clear research focus on privacy-preserving ML in healthcare settings. He has hands-on experience with federated learning, differential privacy, and LLM-based clinical pipelines. He is looking for a funded PhD position with a PI who works at the intersection of machine learning systems and healthcare applications. He wants to contribute to real-world deployable AI, not just benchmark-chasing. He is open to CS, Biomedical Informatics, or Health Informatics departments. Strong communicator, publication ready.",
+  "resume_text": "Arjun Mehta | arjun.mehta@email.com | github.com/arjunmehta-ml\n\nEDUCATION\nM.Tech Data Science & AI — IIT Hyderabad (2022–2024) | GPA 9.1/10\nThesis: Federated Learning with Differential Privacy for Healthcare Data\nB.Tech Computer Science — NIT Trichy (2018–2022) | GPA 8.7/10\n\nPUBLICATIONS\nPrivacy-Preserving Federated Learning for Clinical NLP. IEEE BIBM 2023.\n\nEXPERIENCE\nResearch Intern — IIIT Bangalore (May–Jul 2023)\nBuilt federated learning prototype across 3 simulated hospital nodes using PySyft\nAchieved 94% accuracy on ICU mortality prediction with epsilon=1.0 DP guarantee\n\nSKILLS\nML/DL: PyTorch, TensorFlow, HuggingFace Transformers, Scikit-learn\nPrivacy: PySyft, Opacus, TensorFlow Privacy\nData: Apache Spark, SQL, Pandas\nInfra: Docker, Git, Linux"
+}
