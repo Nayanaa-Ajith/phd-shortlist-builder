@@ -83,7 +83,8 @@ python main.py --profile path/to/your_student.json --output-dir my_outputs
 ```bash
 python -m pipeline.feedback_loop outcomes.csv
 ```
-
+### 4. View results in Streamlit UI
+streamlit run app.py
 ---
 
 ## Sample Student Profile
@@ -122,6 +123,7 @@ phd-shortlist-builder/
 ├── README.md
 ├── DECISIONS.md                   # Trade-off writeup
 ├── schema.md                      # Output JSON schema
+├── app.py                         # Streamlit results viewer
 ├── pipeline/
 │   ├── stage1_extractor.py        # Research area expansion
 │   ├── stage2_discovery.py        # OpenAlex author search

@@ -113,3 +113,6 @@ This means every paper in the output has a DOI and a `url` field pointing to `do
 ## General Architecture Principle
 
 Every design decision above follows one rule: **the cost of a false positive (wrong supervisor surfaced) is higher than the cost of a false negative (valid supervisor missed)**. The assignment states this explicitly. All filters are set conservatively, and the coverage requirement (≥50 supervisors) is met by broadening search terms rather than loosening quality filters.
+
+## Groq free tier constraint
+The free tier enforces both request-per-minute and token-per-minute limits. With 109 candidates, approximately 25 LLM-generated why_match blurbs succeed per run; the remainder fall back to a grounded template. On a paid Groq tier or with OpenAI API, all 109 would receive LLM-generated blurbs. This is documented as a known limitation, not a design flaw.
